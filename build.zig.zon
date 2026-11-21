@@ -45,8 +45,8 @@
             .lazy = true,
         },
         .fdk_aac = .{
-            .url = "git+https://github.com/nat3Github/cpp-lib-fdk-aac#890757253d060d16cb73df6f8fdce8f61e55e461",
-            .hash = "fdk_aac-2.0.3-XEQX4y7EhQD8Ijs92wxOPDc4Hp2wju2g1To5uXVP7IJL",
+            .url = "git+https://github.com/nat3Github/cpp-lib-fdk-aac#fcc779a10940802bf6208bd4f0e7b19c49ce161a",
+            .hash = "fdk_aac-2.0.3-XEQX403EhQDcpAPgKlzwgmyXi5dScC6tHG-yc0umbuIP",
             .lazy = true,
         },
         .alac = .{
