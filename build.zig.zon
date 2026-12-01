@@ -15,18 +15,18 @@
             .lazy = true,
         },
         .opus = .{
-            .url = "git+https://github.com/nat3Github/c-lib-opus#3f748fc33c9e5786e6bf7877a6c82abcdc071d07",
-            .hash = "opus-1.6.1-PWTqXbaxMgA57LGUb00dd8fXdQ6yLEDfbJoUCSpZkzso",
+            .url = "git+https://github.com/nat3Github/c-lib-opus#057a7a16f9321337eb497ed4bab7a841a5412028",
+            .hash = "opus-1.6.1-PWTqXVAEMwCVbgFFR34wahGLiJaqsFYohbroAzojauQX",
             .lazy = true,
         },
         .opusenc = .{
-            .url = "git+https://github.com/nat3Github/c-lib-opusenc#135c85840e11f5e17aef5d57fc97fcda3eb82615",
-            .hash = "opusenc-0.3.0-ZjOtJ1_-AgAnDls2yYtVGSwfC2qr5axhWqP-y1KHxgMC",
+            .url = "git+https://github.com/nat3Github/c-lib-opusenc#6ca29475867a7f8fb3c5f1bd8925f9ac77f88d3a",
+            .hash = "opusenc-0.3.0-ZjOtJ1_-AgAVS4HiYqWirSXvHLtSNjZnaZaqmerkiVEA",
             .lazy = true,
         },
         .opusfile = .{
-            .url = "git+https://github.com/nat3Github/c-lib-opusfile#6dcbfb897b4c22b6e6b8b97d45fc80a1b0974a3d",
-            .hash = "opusfile-0.12.0-zqaoSKyYBADMBd6y5Pm56se8a4w5unsfzPoJ13JtuVOg",
+            .url = "git+https://github.com/nat3Github/c-lib-opusfile#0b6d0c036aca6443e675724955ce39f3ae82a6e9",
+            .hash = "opusfile-0.12.0-zqaoSKyYBADklBUKuU7hswBZaiugtmVyCTSxPQuEzYsO",
             .lazy = true,
         },
         .flac = .{
